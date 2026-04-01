@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  background: #07050f;
+  overflow: hidden;
+}
+
+.game-wrapper {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.game-container {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+/* FIXED (no SCSS nonsense) */
+.counter:hover {
+  border-color: var(--accent-border);
+}
